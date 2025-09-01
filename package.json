@@ -1,0 +1,40 @@
+{
+  "name": "savvy-service",
+  "version": "1.0.0",
+  "description": "Personal Finance Management API - Serverless Backend",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Build complete'",
+    "start": "node api/index.js",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "@vercel/postgres": "^0.5.1",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "helmet": "^7.1.0",
+    "joi": "^17.11.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "vercel": "^32.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "finance",
+    "personal-finance",
+    "budget",
+    "expense-tracker",
+    "serverless",
+    "vercel"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
